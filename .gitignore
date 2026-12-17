@@ -1,0 +1,17 @@
+.venv/*
+.vscode/
+__pycache__/
+wheels/
+*.log
+
+/Dataset/
+/backups/
+*.pth
+*.pt
+*.onnx
+*.engine
+*.pyc
+.env
+.env.*
+*.pem
+*.key
